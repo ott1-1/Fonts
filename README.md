@@ -2,4 +2,4 @@
 
 ## Installation
 
-Download and extract to `C:\Program Files (x86)\World of Warcraft\_retail_`
+Copy into `C:\Program Files (x86)\World of Warcraft\_retail_`
