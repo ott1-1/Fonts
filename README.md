@@ -2,4 +2,4 @@
 
 ## Installation
 
-Copy into `C:\Program Files (x86)\World of Warcraft\_retail_`
+Copy `Fonts` into `C:\Program Files (x86)\World of Warcraft\_retail_`
